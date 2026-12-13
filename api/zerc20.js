@@ -44,7 +44,7 @@ module.exports = async (req, res) => {
       body: JSON.stringify({
         accept: CHAINS.map(chainId => ({ chainId, token: ZUSDC, amount: baseUnits })),
         orderId,
-        redirectUrl: SITE + '/?paid=1#book',
+        redirectUrl: SITE + '/pay/?paid=1',
         expiresIn: 3600,
       }),
     });
